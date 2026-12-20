@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="KK initials avatar">
+  <rect width="120" height="120" rx="24" fill="#16213E"/>
+  <rect x="4" y="4" width="112" height="112" rx="20" fill="none" stroke="#F4B43A" stroke-width="2.5"/>
+  <path d="M28 84V36h10v21l20-21h13L50 58l23 26H60L42 63l-4 4v17H28zm48 0V36h10v21l20-21h13L98 58l23 26h-13L90 63l-4 4v17H76z" fill="#FAF8F5" transform="translate(-14, 0) scale(0.92)"/>
+  <circle cx="98" cy="24" r="6" fill="#F4B43A"/>
+</svg>

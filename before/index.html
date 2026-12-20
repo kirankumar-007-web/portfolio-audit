@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiran Kumar | Web Developer</title>
+  <meta name="description" content="Personal portfolio of Kiran Kumar, a Web Developer building clean, responsive, and accessible websites.">
+  <link rel="icon" type="image/svg+xml" href="assets/avatar-kk.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<!--
+  ====================================================================
+  PERSONAL CONTENT (EDIT HERE)
+  Update your name, role, bio, skills, project details, and links
+  below, then apply matching edits in the HTML sections if needed.
+  ====================================================================
+  Name:        Kiran Kumar
+  Role:        Web Developer
+  Tagline:     Building clean, responsive, and accessible web experiences.
+
+  About:
+  I am a web developer focused on building clean, responsive, and
+  accessible websites that work reliably across phones, tablets, and
+  desktops. I enjoy turning practical ideas into working web pages with
+  well-structured HTML, modern CSS, and interactive JavaScript. My
+  approach emphasizes readable code, thoughtful layout, and careful
+  attention to accessibility.
+
+  Skills:
+  HTML5, CSS3, JavaScript, Responsive Web Design, Flexbox & Grid,
+  Web Accessibility, Git & GitHub
+
+  Sample Projects (replace https://github.com/ with your repository URLs):
+  1. Personal Blog Layout (Sample project)
+     Responsive blog homepage practising semantic HTML and CSS Grid.
+     Tags: HTML5, CSS Grid
+     Link: https://github.com/
+
+  2. Landing Page Redesign (Sample project)
+     Mobile-first landing page practising Flexbox and responsive images.
+     Tags: CSS3, Flexbox, Responsive Design
+     Link: https://github.com/
+
+  3. To-Do List App (Sample project)
+     Simple task list practising DOM manipulation.
+     Tags: JavaScript, DOM
+     Link: https://github.com/
+
+  Contact (replace placeholders with your own details):
+  - Email:    kiran@example.com
+  - GitHub:   https://github.com/
+  - LinkedIn: https://www.linkedin.com/
+  ====================================================================
+-->
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#top" aria-label="Kiran Kumar home">KK</a>
+      <ul class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="top" class="site-header">
+    <div class="container hero-inner">
+      <div class="hero-avatar">
+        <img
+          src="assets/avatar-kk.svg"
+          alt="Monogram avatar with initials KK for Kiran Kumar"
+          width="96"
+          height="96"
+        >
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Web Developer</p>
+        <h1>Kiran Kumar</h1>
+        <p class="hero-lead">
+          Building clean, responsive, and accessible websites that turn practical ideas into working products.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="about-heading">About</h2>
+        </div>
+        <div class="about-card">
+          <p>
+            I am a web developer focused on building clean, responsive, and accessible websites that work reliably across phones, tablets, and desktops. I enjoy turning practical ideas into working web pages with well-structured HTML, modern CSS, and interactive JavaScript. My approach emphasizes readable code, thoughtful layout, and careful attention to accessibility.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-tinted" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="skills-heading">Skills</h2>
+        </div>
+        <div class="skill-group">
+          <ul class="tag-list">
+            <li class="tag">HTML5</li>
+            <li class="tag">CSS3</li>
+            <li class="tag">JavaScript</li>
+            <li class="tag">Responsive Web Design</li>
+            <li class="tag">Flexbox &amp; Grid</li>
+            <li class="tag">Web Accessibility</li>
+            <li class="tag">Git &amp; GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Replace these sample projects with Kiran's real projects before publishing. -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="projects-heading">Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                src="screenshots/desktop-1280.png"
+                alt="Desktop screenshot preview of a responsive Personal Blog Layout using semantic HTML and CSS Grid"
+              >
+            </div>
+            <div class="project-body">
+              <p class="project-badge">Sample project</p>
+              <h3>Personal Blog Layout</h3>
+              <p>
+                A responsive blog homepage sample practising semantic HTML structure and multi-column CSS Grid.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li class="tag">HTML5</li>
+                <li class="tag">CSS Grid</li>
+              </ul>
+              <div class="project-footer">
+                <a
+                  class="project-link"
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Personal Blog Layout on GitHub (placeholder, opens in new tab)"
+                >
+                  View on GitHub (placeholder) <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                src="screenshots/mobile-360.png"
+                alt="Mobile screenshot preview of a mobile-first Landing Page Redesign using Flexbox and responsive images"
+              >
+            </div>
+            <div class="project-body">
+              <p class="project-badge">Sample project</p>
+              <h3>Landing Page Redesign</h3>
+              <p>
+                A mobile-first landing page sample practising Flexbox alignment and responsive images across screen sizes.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li class="tag">CSS3</li>
+                <li class="tag">Flexbox</li>
+                <li class="tag">Responsive Design</li>
+              </ul>
+              <div class="project-footer">
+                <a
+                  class="project-link"
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Landing Page Redesign on GitHub (placeholder, opens in new tab)"
+                >
+                  View on GitHub (placeholder) <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                src="screenshots/desktop-1280.png"
+                alt="Desktop screenshot preview of a To-Do List App practising JavaScript DOM manipulation"
+              >
+            </div>
+            <div class="project-body">
+              <p class="project-badge">Sample project</p>
+              <h3>To-Do List App</h3>
+              <p>
+                A simple task list sample practising interactive JavaScript and DOM manipulation.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li class="tag">JavaScript</li>
+                <li class="tag">DOM</li>
+              </ul>
+              <div class="project-footer">
+                <a
+                  class="project-link"
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View To-Do List App on GitHub (placeholder, opens in new tab)"
+                >
+                  View on GitHub (placeholder) <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-tinted" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="contact-heading">Contact</h2>
+        </div>
+        <div class="contact-card">
+          <p class="contact-intro">
+            Have a question, project idea, or opportunity in mind? Feel free to reach out by email or connect on GitHub and LinkedIn.
+          </p>
+          <ul class="contact-links">
+            <li>
+              <a class="contact-link" href="mailto:kiran@example.com">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">kiran@example.com</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Kiran Kumar. Built with plain HTML &amp; CSS.</p>
+      <a class="footer-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
